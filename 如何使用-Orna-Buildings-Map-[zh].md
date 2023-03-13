@@ -35,7 +35,7 @@
 這區塊的資訊不會上傳，只有你跟你背後的人看得到
 
 標題左邊的 `[ + ]` 按鈕可新增標記  
-標記資訊可調整名稱語視野範圍(VD, ViewDistance)
+標記資訊可調整名稱 & 視野範圍(VD, ViewDistance)
 
 ![rplus github io_Orna_map_ (3)](https://user-images.githubusercontent.com/1808835/224609168-229f9c41-cdb4-448e-8ce2-438dc88aaf3a.png)
 
