@@ -3,7 +3,7 @@ https://rplus.github.io/Orna/map/
 You can use this map to share nearby Orna buildings with other players.
 Olympic Tower only for now.
 
-## Main Interface
+# Main Interface
 
 * Left & Top: map zoom-in / zoom-out
 * Right & Top: could switch different map layers
@@ -11,7 +11,7 @@ Olympic Tower only for now.
 
 ![image](https://user-images.githubusercontent.com/1808835/224599657-65844a29-663c-4c78-8a65-1a89575f2428.png)
 
-### 1. Buldings Panel
+## 1. Buldings Panel
 
 Custom filters for buidings.
 
@@ -32,7 +32,8 @@ The most important thing: `[ + ]` button on the left of panel title
 
 ![image](https://user-images.githubusercontent.com/1808835/224604749-d52a7b6b-762a-4839-a88f-4cff782bf2b1.png)
 
-###　2. Portals Panel
+
+## 2. Portals Panel
 
 You could create portal/wv position here.  
 It will be nice note for your alts' wv.  
@@ -49,8 +50,7 @@ Quick move to the marker position by clicking the `anchor` icon on left and top 
 
 ![image](https://user-images.githubusercontent.com/1808835/224609659-dbd68219-39d0-400e-9acd-f6416e73c02a.png)
 
-
-###　3. Custom Setting Panel
+## 3. Custom Setting Panel
 
 1. custom building marker icon style
 2. default view distance
