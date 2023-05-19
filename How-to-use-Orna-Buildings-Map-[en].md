@@ -9,7 +9,8 @@ Olympic Tower only for now.
 * Right & Top: could switch different map layers
 * Left & bottom: There are multi panels in the hamburger menu: buildings, portals, settings & location button.
 
-![image](https://user-images.githubusercontent.com/1808835/224599657-65844a29-663c-4c78-8a65-1a89575f2428.png)
+![en](https://github.com/Rplus/Orna/assets/1808835/e2e62a7a-a2eb-4fd7-bd7f-d2cb9d4184bf)
+
 
 ## 1. Buldings Panel
 
